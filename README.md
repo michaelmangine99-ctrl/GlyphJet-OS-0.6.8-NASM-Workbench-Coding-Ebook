@@ -102,16 +102,6 @@ Launch the application:
 python3 workbench.py
 ```
 
-## Coding for GlyphJet 0.6.8 — Ebook
-
-The included *Coding for GlyphJet 0.6.8* ebook accompanies the operating system and NASM Workbench.
-
-The ebook is intended for readers interested in exploring GlyphJet OS, assembly language programming, and low-level software development.
-
-**Author:** Michael Mangine
-
-**Format:** PDF
-
 [Read or download Coding for GlyphJet 0.6.8](./Coding-for-GlyphJet-0.6.8.pdf)
 
 ## System Requirements
