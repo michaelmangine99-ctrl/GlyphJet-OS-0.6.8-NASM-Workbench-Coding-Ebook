@@ -25,21 +25,18 @@ GlyphJet OS 0.6.8 includes a preconfigured UTM virtual machine, NASM Workbench, 
 
 ## Screenshots
 
-### GlyphJet OS 0.6.8 — Command Prompt
-
-![GlyphJet OS](screenshots/glyphjet-os.png)
+### GlyphJet OS 0.6.8
+![GlyphJet OS](./glyphjet-os.png)
 
 ### Built-in File Manager
+![File Manager](./file-manager.png)
 
-![GlyphJet File Manager](screenshots/file-manager.png)
+### Z Warp
+![Z Warp](./z-warp.png)
 
-### Z Warp — Dungeon Adventure
+### Stackline
+![Stackline](./stackline.png)
 
-![Z Warp Gameplay](screenshots/z-warp.png)
-
-### Stackline — Falling-Block Puzzle Game
-
-![Stackline Gameplay](screenshots/stackline.png)
 
 
 ## 14 Built-in Games
